@@ -1,0 +1,19 @@
+@keyframes card-in {
+  from { opacity: 0; transform: translateY(9px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes spin { to { transform: rotate(360deg); } }
+@keyframes dot-bounce {
+  from { opacity: .35; transform: translateY(0); }
+  to { opacity: 1; transform: translateY(-4px); }
+}
+@keyframes equalize {
+  0%, 100% { transform: scaleY(.5); }
+  50% { transform: scaleY(1); }
+}
+.brand-symbol i:nth-child(2), .brand-symbol i:nth-child(3) { transform-origin: center; animation: equalize 1.4s ease-in-out infinite; }
+.brand-symbol i:nth-child(3) { animation-delay: .32s; }
+.hero-feature { animation: card-in .65s .12s both; }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
+}

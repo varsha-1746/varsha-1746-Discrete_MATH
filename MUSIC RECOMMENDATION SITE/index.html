@@ -1,0 +1,263 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#08090D">
+  <meta name="description" content="Explore a song dataset, compare musical features and try a working music recommendation prototype.">
+  <title>SONORA — Discover Music Beyond Your Playlist</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/style.css">
+  <link rel="stylesheet" href="/css/animations.css">
+  <link rel="stylesheet" href="/css/responsive.css">
+</head>
+<body>
+  <div class="page-glow page-glow-purple" aria-hidden="true"></div>
+  <div class="page-glow page-glow-cyan" aria-hidden="true"></div>
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="SONORA home"><span class="brand-symbol"><i></i><i></i><i></i><i></i></span><span>SONORA</span></a>
+    <button class="mobile-menu-button" id="mobile-menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
+      <a class="nav-item active" href="#collection" data-page-link="collection">The collection</a>
+      <a class="nav-item" href="#similarity" data-page-link="similarity">How it works</a>
+      <a class="nav-item" href="#experience" data-page-link="experience">Try it</a>
+    </nav>
+    <button class="profile-button" id="profile-button" type="button" aria-label="Open your library"><span>♪</span></button>
+  </header>
+
+  <main>
+    <div class="app-page" id="collection" data-page="collection">
+    <section class="hero" id="home">
+      <div class="hero-backdrop" id="hero-backdrop"></div>
+      <div class="hero-vignette"></div>
+      <div class="hero-content page-width">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="eyebrow-pulse"></span> A NEW WAY TO FIND YOUR SOUND</div>
+          <h1>DISCOVER MUSIC.<br><span>BEYOND YOUR</span><br>PLAYLIST.</h1>
+          <p>Find your next favourite song through a world of music curated around your taste.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#browse">Explore the dataset <span>↗</span></a>
+            <a class="button button-glass" href="#experience"><span class="mini-play">▶</span> Try a recommendation</a>
+          </div>
+          <div class="hero-footnote"><span class="footnote-line"></span> 100 songs <i>·</i> 9 languages <i>·</i> endless ways to listen</div>
+        </div>
+        <button class="hero-feature" id="hero-feature" type="button" aria-label="Explore featured song">
+          <span class="hero-feature-image"><img id="hero-artwork" alt="" fetchpriority="high"></span>
+          <span class="hero-feature-shade"></span>
+          <span class="hero-feature-meta"><span class="trending-pill"><i></i> TRENDING NOW</span><span>SONORA SELECTS</span></span>
+          <span class="hero-feature-caption"><span class="micro-label">FEATURED TRACK</span><strong id="hero-title">A world in every sound.</strong><span id="hero-artist">Find a new favourite</span></span>
+          <span class="hero-feature-arrow" aria-hidden="true">↗</span>
+        </button>
+      </div>
+      <a class="scroll-hint" href="#method-overview"><span></span> HOW THE COLLECTION IS BUILT</a>
+    </section>
+
+    <section class="section page-width method-overview" id="method-overview">
+      <div class="section-heading">
+        <div><p class="eyebrow">FROM SONGS TO SIGNALS</p><h2>A small collection.<br><span>A lot to discover.</span></h2></div>
+        <p class="heading-copy">Every track is described by a few familiar details. Those details become the building blocks for finding music that feels connected.</p>
+      </div>
+      <div class="method-cards">
+        <article class="method-card"><span class="method-index">01</span><div><h3>Collect the details</h3><p>Title, artist, language, genre, mood, instruments and tags give each song its own profile.</p></div><span class="method-icon">♫</span></article>
+        <article class="method-card"><span class="method-index">02</span><div><h3>Build a feature set</h3><p>Distinct labels are gathered into a set, so repeated details count only once.</p></div><span class="method-icon">◈</span></article>
+        <article class="method-card"><span class="method-index">03</span><div><h3>Check the catalogue</h3><p>Unique song IDs, consistent labels and sensible fields keep the collection ready to use.</p></div><span class="method-icon">✓</span></article>
+      </div>
+      <p class="dataset-note"><span class="live-dot"></span><strong>Prototype dataset</strong> · 100 songs · nine languages · searchable by title, artist, genre and mood</p>
+    </section>
+
+    <section class="section page-width discover-section" id="discover">
+      <div class="section-heading">
+        <div><p class="eyebrow">YOUR SOUND STARTS HERE</p><h2>Music for every <span>version of you.</span></h2></div>
+        <a class="subtle-link" href="#browse">Explore the collection <span>↗</span></a>
+      </div>
+      <div class="mood-tiles">
+        <button class="mood-tile mood-dreamy" data-mood="Dreamy" type="button"><span>01 / SOFT FOCUS</span><strong>Drift<br>away.</strong><i>↗</i></button>
+        <button class="mood-tile mood-energy" data-mood="Energetic" type="button"><span>02 / FULL VOLUME</span><strong>Feel the<br>rush.</strong><i>↗</i></button>
+        <button class="mood-tile mood-romance" data-mood="Romantic" type="button"><span>03 / AFTER HOURS</span><strong>Stay a<br>little.</strong><i>↗</i></button>
+        <button class="mood-tile mood-reset" data-mood="Hopeful" type="button"><span>04 / FRESH START</span><strong>Begin<br>again.</strong><i>↗</i></button>
+      </div>
+    </section>
+
+    <section class="section page-width" id="trending">
+      <div class="section-heading">
+        <div><p class="eyebrow">THE WORLD IS LISTENING</p><h2>Trending <span>right now.</span></h2></div>
+        <span class="section-aside"><span class="live-dot"></span> UPDATED COLLECTION</span>
+      </div>
+      <div class="song-grid song-grid-five" id="trending-grid"></div>
+    </section>
+
+    <section class="artist-band">
+      <div class="page-width">
+        <div class="section-heading">
+          <div><p class="eyebrow">THE VOICES BEHIND THE FEELING</p><h2>Artists you’ll <span>come back to.</span></h2></div>
+          <a class="subtle-link" href="#browse">Meet the collection <span>↗</span></a>
+        </div>
+        <div class="artist-row" id="artist-row"></div>
+      </div>
+    </section>
+
+    <section class="section page-width browse-section" id="browse">
+      <div class="section-heading browse-heading">
+        <div><p class="eyebrow">THE SONORA COLLECTION</p><h2>Find your <span>frequency.</span></h2><p class="heading-copy">A little curiosity goes a long way. Search by song or artist, then explore by sound.</p></div>
+        <div class="library-total"><strong id="song-total">100</strong><span>songs to discover</span></div>
+      </div>
+      <div class="browse-toolbar">
+        <label class="search-field"><span class="search-icon" aria-hidden="true">⌕</span><input id="song-search" type="search" placeholder="Search songs, artists..." autocomplete="off" aria-label="Search songs and artists"><kbd>⌘ K</kbd><div class="search-suggestions" id="search-suggestions" hidden></div></label>
+        <label class="filter-field"><span class="sr-only">Filter by language</span><select id="language-filter"><option value="">All languages</option></select><b>⌄</b></label>
+        <label class="filter-field"><span class="sr-only">Filter by genre</span><select id="genre-filter"><option value="">All genres</option></select><b>⌄</b></label>
+        <label class="filter-field"><span class="sr-only">Filter by mood</span><select id="mood-filter"><option value="">All moods</option></select><b>⌄</b></label>
+      </div>
+      <div class="filter-chips" id="language-chips"></div>
+      <div class="song-grid browse-grid" id="browse-grid"></div>
+      <p class="empty-message" id="browse-empty" hidden>No songs found. Try a different search or filter.</p>
+      <button class="button button-outline load-more" id="load-more" type="button">Load more songs <span>↓</span></button>
+    </section>
+    </div>
+
+    <section class="app-page similarity-page" id="similarity" data-page="similarity" hidden>
+      <div class="page-width">
+        <section class="section similarity-intro">
+          <div class="section-heading">
+            <div><p class="eyebrow">A QUICK LOOK UNDER THE HOOD</p><h2>How two songs<br><span>find common ground.</span></h2></div>
+            <p class="heading-copy">The engine standardizes feature labels, checks what overlaps, then uses that signal to order recommendations.</p>
+          </div>
+          <div class="engine-steps">
+            <article class="engine-step"><span>01 / NORMALIZE</span><strong>Make labels consistent</strong><p>“ Pop ” and “pop” are treated as the same feature.</p></article>
+            <span class="step-connector" aria-hidden="true">→</span>
+            <article class="engine-step"><span>02 / COMPARE</span><strong>Look for shared traits</strong><p>Language, style, mood, instruments and tags can overlap.</p></article>
+            <span class="step-connector" aria-hidden="true">→</span>
+            <article class="engine-step"><span>03 / RANK</span><strong>Put closer matches first</strong><p>The strongest overall overlap rises to the top.</p></article>
+          </div>
+        </section>
+        <section class="compare-panel" aria-labelledby="compare-title">
+          <div class="compare-panel-heading"><div><p class="eyebrow">COMPARE ANY TWO TRACKS</p><h3 id="compare-title">See what they share.</h3></div><span class="compare-mark" aria-hidden="true">A ∩ B</span></div>
+          <div class="compare-controls">
+            <label class="compare-select-wrap"><span>SONG A</span><select id="compare-song-a"><option value="">Choose a song</option></select></label>
+            <span class="compare-versus">VS</span>
+            <label class="compare-select-wrap"><span>SONG B</span><select id="compare-song-b"><option value="">Choose another song</option></select></label>
+            <button class="button button-primary" id="compare-submit" type="button">Compare songs <span>↗</span></button>
+          </div>
+          <p class="inline-error" id="compare-error" role="status" hidden></p>
+          <div class="compare-result" id="compare-result" aria-live="polite">
+            <div class="compare-empty"><span>◈</span><strong>Choose two songs to see their connection.</strong><p>We’ll show the shared features and an easy-to-read similarity score.</p></div>
+          </div>
+        </section>
+        <aside class="math-note"><span class="math-note-icon">i</span><p><strong>The short version</strong> Similarity is based on shared features compared with all distinct features across both songs. For example, 3 shared details out of 5 distinct details gives a 60% match. The full arithmetic stays behind the scenes.</p></aside>
+      </div>
+    </section>
+
+    <div class="app-page" id="experience" data-page="experience" hidden>
+    <section class="recommendation-section" id="recommendations">
+      <div class="page-width section">
+        <div class="section-heading">
+          <div><p class="eyebrow">PUT THE IDEA TO WORK</p><h2>Start with a song.<br><span>Find another favourite.</span></h2></div>
+          <p class="heading-copy recommendation-intro">Pick a track you love and we’ll find the songs that belong beside it.</p>
+        </div>
+        <div class="recommendation-bar">
+          <div class="recommendation-icon">✳</div>
+          <div class="recommendation-prompt"><strong>What are you listening to?</strong><span>Choose any song from the collection</span></div>
+          <label class="recommendation-select"><span class="sr-only">Choose a song to get recommendations</span><select id="recommendation-source"><option value="">Choose a starting song</option></select><i>⌄</i></label>
+        </div>
+        <div class="recommendation-content" id="recommendation-content">
+          <div class="recommendation-placeholder"><span class="placeholder-orbit">✳</span><strong>Your next favourite is closer than you think.</strong><span>Pick a starting song above to see your recommendations.</span></div>
+        </div>
+        <p class="inline-error" id="recommendation-error" role="status" hidden></p>
+      </div>
+    </section>
+
+    <section class="section page-width" id="recently-added">
+      <div class="section-heading">
+        <div><p class="eyebrow">JUST LANDED IN SONORA</p><h2>Freshly <span>added.</span></h2></div>
+        <a class="subtle-link" href="#browse">Browse every song <span>↗</span></a>
+      </div>
+      <div class="song-grid song-grid-five" id="recent-grid"></div>
+    </section>
+
+    <section class="playlist-band">
+      <div class="page-width">
+        <div class="section-heading">
+          <div><p class="eyebrow">A MOOD, A MOMENT, A MIX</p><h2>Playlists for the <span>way you feel.</span></h2></div>
+          <button class="button button-outline" id="create-playlist-top" type="button"><span>＋</span> Create a playlist</button>
+        </div>
+        <div class="playlist-grid" id="curated-playlists"></div>
+        <div class="curated-playlist-tracks" id="curated-playlist-tracks"></div>
+      </div>
+    </section>
+
+    <section class="section page-width library-section" id="library">
+      <div class="section-heading">
+        <div><p class="eyebrow">YOUR MUSIC, YOUR WAY</p><h2>My <span>library.</span></h2></div>
+        <button class="button button-outline" id="create-playlist" type="button"><span>＋</span> New playlist</button>
+      </div>
+      <div class="library-tabs" role="tablist" aria-label="Your library">
+        <button class="library-tab active" type="button" role="tab" aria-selected="true" data-library-tab="favorites">Favourites <span id="favorite-count">0</span></button>
+        <button class="library-tab" type="button" role="tab" aria-selected="false" data-library-tab="recent">Recently played</button>
+        <button class="library-tab" type="button" role="tab" aria-selected="false" data-library-tab="playlists">Your playlists <span id="playlist-count">0</span></button>
+      </div>
+      <div id="library-content"></div>
+      <p class="empty-message" id="library-empty">Save a song you love and it’ll be waiting here.</p>
+    </section>
+
+    <section class="closing-banner page-width">
+      <div class="closing-image" aria-hidden="true"></div>
+      <div class="closing-content"><p class="eyebrow">THERE’S MORE OUT THERE</p><h2>Let the next song<br><span>find its way to you.</span></h2><a class="button button-primary" href="#browse">Keep exploring <span>↗</span></a></div>
+    </section>
+    </div>
+  </main>
+
+  <footer class="footer page-width">
+    <a class="brand" href="#home"><span class="brand-symbol"><i></i><i></i><i></i><i></i></span><span>SONORA</span></a>
+    <p>Explore the data. Compare the sound. Find a new favourite.</p>
+    <span>AN INTERACTIVE RECOMMENDATION PROTOTYPE</span>
+  </footer>
+
+  <aside class="music-player" aria-label="Music preview player">
+    <div class="player-track">
+      <div class="player-art"><img id="player-artwork" alt=""></div>
+      <div class="player-track-copy"><strong id="player-title">Choose a song to begin</strong><span id="player-artist">SONORA COLLECTION</span></div>
+      <button class="player-like" id="player-like" type="button" aria-label="Save current song" title="Save song" disabled>♡</button>
+    </div>
+    <div class="player-main">
+      <div class="player-controls">
+        <button class="control-button" id="player-previous" type="button" aria-label="Previous song" title="Previous song">|◀</button>
+        <button class="control-button control-play" id="player-play" type="button" aria-label="Audio preview unavailable" title="Audio preview unavailable" disabled>▶</button>
+        <button class="control-button" id="player-next" type="button" aria-label="Next song" title="Next song">▶|</button>
+        <span class="player-status" id="player-status">Demo player · preview unavailable</span>
+      </div>
+      <div class="player-timeline"><span id="player-time">—:—</span><input id="player-progress" type="range" min="0" max="100" value="0" aria-label="Preview progress" disabled><span id="player-duration">—:—</span></div>
+    </div>
+    <div class="player-volume"><span aria-hidden="true">◖</span><input id="player-volume" type="range" min="0" max="1" step="0.01" value="0.8" aria-label="Volume" disabled></div>
+    <audio id="audio-element" preload="none"></audio>
+  </aside>
+
+  <dialog class="modal song-modal" id="song-dialog" aria-labelledby="detail-title">
+    <button class="modal-close" type="button" data-close-dialog aria-label="Close song details">×</button>
+    <div id="song-detail-content"></div>
+  </dialog>
+  <dialog class="modal playlist-modal" id="playlist-dialog" aria-labelledby="playlist-dialog-title">
+    <button class="modal-close" type="button" data-close-dialog aria-label="Close">×</button>
+    <form id="playlist-form">
+      <p class="eyebrow">MAKE IT YOURS</p><h2 id="playlist-dialog-title">Create a <span>playlist.</span></h2>
+      <label class="form-label" for="playlist-name">Playlist name</label>
+      <input class="modal-input" id="playlist-name" name="name" maxlength="40" placeholder="Late night, long drives..." required>
+      <label class="form-label" for="playlist-first-song">Add a first song <small>OPTIONAL</small></label>
+      <select class="modal-input" id="playlist-first-song" name="song"><option value="">Start with an empty playlist</option></select>
+      <button class="button button-primary modal-submit" type="submit">Create playlist <span>↗</span></button>
+    </form>
+  </dialog>
+  <dialog class="modal add-modal" id="add-dialog" aria-labelledby="add-dialog-title">
+    <button class="modal-close" type="button" data-close-dialog aria-label="Close">×</button>
+    <form id="add-song-form">
+      <p class="eyebrow">SAVE IT FOR LATER</p><h2 id="add-dialog-title">Add to a <span>playlist.</span></h2>
+      <input id="add-song-id" type="hidden">
+      <label class="form-label" for="playlist-choice">Choose a playlist</label>
+      <select class="modal-input" id="playlist-choice" required></select>
+      <button class="button button-primary modal-submit" type="submit">Add song <span>↗</span></button>
+    </form>
+  </dialog>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script type="module" src="/js/app.js"></script>
+</body>
+</html>

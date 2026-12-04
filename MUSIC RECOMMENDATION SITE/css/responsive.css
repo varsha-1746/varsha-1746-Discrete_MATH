@@ -1,0 +1,116 @@
+@media (max-width: 1080px) {
+  .page-width { width: min(100% - 60px,1280px); }
+  .topbar { padding-inline: 30px; }
+  .primary-nav { gap: 23px; }
+  .hero-content { gap: 32px; }
+  .hero-feature { height: 430px; }
+  .song-grid, .browse-grid, .recommendation-grid { grid-template-columns: repeat(4,minmax(0,1fr)); }
+  .song-grid-five > .song-card:nth-child(n+5) { display: none; }
+  .artist-row { gap: 12px; }
+  .curated-card { grid-template-columns: 73px minmax(0,1fr) 25px; gap: 11px; padding: 11px; }
+  .curated-cover { width: 73px; height: 73px; }
+  .user-playlist-grid { grid-template-columns: repeat(3,minmax(0,1fr)); }
+}
+@media (max-width: 760px) {
+  html { scroll-padding-top: 114px; }
+  .page-width { width: calc(100% - 40px); }
+  .topbar { height: 65px; padding-inline: 20px; }
+  .brand { font-size: 15px; }
+  .mobile-menu-button { display: grid; order: 3; margin-left: 9px; font-size: 15px; }
+  .profile-button { margin-left: auto; }
+  .primary-nav { position: absolute; top: 64px; right: 0; left: 0; display: none; height: auto; flex-direction: column; align-items: stretch; gap: 0; padding: 8px 20px 14px; border-bottom: 1px solid rgba(255,255,255,.09); background: rgba(8,9,13,.97); }
+  .primary-nav.nav-open { display: flex; }
+  .nav-item { min-height: 39px; }
+  .nav-item.active::after { right: auto; width: 23px; }
+  .hero { min-height: 0; }
+  .hero-content { min-height: 0; grid-template-columns: 1fr; gap: 30px; padding-top: 110px; padding-bottom: 57px; }
+  .hero-copy { padding: 0; }
+  .hero h1 { font-size: clamp(48px,10.5vw,76px); }
+  .hero-copy > p { max-width: 390px; font-size: 12px; }
+  .hero-footnote { margin-top: 25px; font-size: 8px; }
+  .hero-feature { width: min(100% - 20px,520px); height: 380px; justify-self: center; }
+  .scroll-hint { bottom: 14px; }
+  .section { padding-block: 62px; }
+  .section-heading { align-items: flex-start; flex-direction: column; gap: 14px; margin-bottom: 25px; }
+  .section-heading h2 { font-size: clamp(31px,7vw,43px); }
+  .section-aside { padding: 0; }
+  .mood-tiles { grid-template-columns: repeat(2,1fr); gap: 9px; }
+  .mood-tile { min-height: 143px; padding: 14px; }
+  .mood-tile > strong { font-size: 21px; }
+  .song-grid, .browse-grid, .recommendation-grid { grid-template-columns: repeat(3,minmax(0,1fr)); gap: 21px 12px; }
+  .song-grid-five > .song-card:nth-child(n+5) { display: block; }
+  .song-grid-five > .song-card:nth-child(n+4) { display: none; }
+  .artist-band, .playlist-band { padding-block: 52px; }
+  .artist-row { grid-template-columns: repeat(3,1fr); row-gap: 22px; }
+  .artist-image { width: min(100%,100px); }
+  .browse-heading { flex-direction: row; align-items: flex-end; }
+  .library-total { flex: 0 0 auto; padding: 0; }
+  .browse-toolbar { flex-wrap: wrap; }
+  .search-field { flex-basis: 100%; }
+  .filter-field { min-width: 0; flex: 1; }
+  .recommendation-section .section { padding-block: 61px; }
+  .recommendation-bar { grid-template-columns: 40px 1fr; gap: 11px; }
+  .recommendation-select { grid-column: 1 / -1; }
+  .recommendation-selected { flex-wrap: wrap; }
+  .recommendation-selected .text-action { margin-left: auto; }
+  .playlist-grid { grid-template-columns: 1fr; }
+  .curated-card { min-height: 119px; grid-template-columns: 76px minmax(0,1fr) 30px; padding: 12px; }
+  .curated-cover { width: 76px; height: 76px; }
+  .library-section .section-heading { flex-direction: row; align-items: flex-end; }
+  .user-playlist-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
+  .closing-banner { min-height: 260px; padding: 30px 24px; }
+  .footer { min-height: 77px; margin-bottom: 72px; }
+  .footer > p { display: none; }
+  .footer > span { max-width: 130px; font-size: 6px; text-align: right; }
+  .music-player { min-height: 67px; grid-template-columns: minmax(0,1fr) auto; gap: 6px; padding: 6px 13px; }
+  .player-art { width: 36px; height: 36px; }
+  .player-main { display: flex; justify-content: flex-end; }
+  .player-controls { gap: 8px; }
+  .player-status, .player-timeline, .player-volume { display: none; }
+  .control-button { width: 23px; height: 23px; }
+  .control-play { width: 28px; height: 28px; }
+  .player-like { padding-inline: 3px; }
+  .modal { padding: 20px; }
+}
+@media (max-width: 480px) {
+  .page-width { width: calc(100% - 32px); }
+  .topbar { padding-inline: 16px; }
+  .hero-content { padding-top: 96px; }
+  .hero h1 { font-size: clamp(45px,12vw,57px); }
+  .hero-actions { align-items: flex-start; flex-direction: column; }
+  .hero-feature { height: 315px; }
+  .hero-feature-caption { right: 22px; bottom: 22px; left: 22px; }
+  .hero-feature-caption strong { max-width: 80%; font-size: 20px; }
+  .hero-feature-arrow { right: 22px; bottom: 25px; }
+  .hero-feature-meta { top: 21px; right: 19px; left: 19px; font-size: 6px; }
+  .section { padding-block: 52px; }
+  .section-heading h2 { font-size: 31px; }
+  .mood-tile { min-height: 124px; }
+  .song-grid, .browse-grid, .recommendation-grid { grid-template-columns: repeat(2,minmax(0,1fr)); gap: 21px 11px; }
+  .song-grid-five > .song-card:nth-child(n+4) { display: block; }
+  .song-grid-five > .song-card:nth-child(n+5) { display: none; }
+  .song-card-title { font-size: 11px; }
+  .artist-card > strong { font-size: 9px; }
+  .artist-image { width: 84px; }
+  .browse-heading { flex-direction: column; align-items: flex-start; }
+  .library-total { align-self: flex-end; margin-top: -6px; }
+  .filter-field { flex-basis: calc(50% - 5px); }
+  #mood-filter { flex-basis: 100%; }
+  .recommendation-result-heading { align-items: flex-start; flex-direction: column; gap: 8px; }
+  .recommendation-result-heading h3 { font-size: 18px; }
+  .recommendation-selected .text-action { font-size: 8px; }
+  .library-tabs { gap: 14px; }
+  .library-section .section-heading { align-items: flex-start; flex-direction: column; }
+  .user-playlist-grid { grid-template-columns: 1fr; }
+  .detail-hero { grid-template-columns: 1fr; align-items: start; gap: 16px; }
+  .detail-hero > img { width: min(100%,230px); }
+  .detail-related { grid-template-columns: 1fr; }
+  .closing-banner { width: calc(100% - 32px); min-height: 240px; padding: 25px 19px; }
+  .closing-content h2 { font-size: 31px; }
+  .footer .brand { font-size: 12px; }
+  .footer > span { max-width: 105px; }
+  .player-track-copy strong { max-width: 135px; font-size: 8px; }
+  .player-track-copy span { max-width: 125px; font-size: 6px; }
+  .player-art { width: 32px; height: 32px; }
+  .player-controls { gap: 5px; }
+}
